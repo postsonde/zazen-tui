@@ -48,4 +48,5 @@ zazen
 
 **GNU General Public License v3.0** (GNU GPLv3) **🄯 All Lights returned** [postsonde](https://postsonde.github.io)
 
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
+---
+`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
