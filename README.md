@@ -1,10 +1,10 @@
 # 🌀 ⛩️Zazen TUI
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> A minimalist terminal user interface (TUI) for Zazen & Kinhin meditation, built with [Textual](https://textualize.io) and the **Dracula** theme.
 
 <p align="center">
   <img src="screenshot.gif" alt="Zazen Terminal Suite Demo" width="85%" />
 </p>
-
-A minimalist terminal user interface (TUI) for Zazen & Kinhin meditation, built with [Textual](https://textualize.io) and the **Dracula** theme.
 
 ## ✨ Key Features
 
@@ -15,11 +15,17 @@ A minimalist terminal user interface (TUI) for Zazen & Kinhin meditation, built 
 
 ## 📦 Installation
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 pipx install zazen-tui
 ```
 
 ## 🚀 Usage
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
 ```bash
 zazen
