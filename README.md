@@ -1,4 +1,4 @@
-# 🌀 Zazen TUI
+# 🌀 ⛩️Zazen TUI
 
 <p align="center">
   <img src="screenshot.gif" alt="Zazen Terminal Suite Demo" width="85%" />
